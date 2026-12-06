@@ -1,4 +1,4 @@
-# Replit Clone ⚡
+# Cook ⚡
 
 A high-performance, feature-rich cloud IDE and coding environment built from scratch with **Next.js App Router**, **TypeScript**, **Tailwind CSS**, **Prisma**, **PostgreSQL**, and **Better Auth**. Designed to replicate core Replit capabilities including real-time code execution, secure file management, interactive terminal prompts, and AI-powered coding assistance.
 
